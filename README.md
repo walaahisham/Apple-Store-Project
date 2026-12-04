@@ -1,5 +1,4 @@
 
-shutil.copy2("/mnt/data/image(20261204-201407).png", shots / "home-light.png")
 
 readme = """<div align="center">
 
