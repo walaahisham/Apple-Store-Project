@@ -123,14 +123,12 @@ This data is stored in the current browser and is not synchronized with a remote
 - Contact messages and newsletter subscriptions are stored locally.
 - This is an independent, Apple-inspired project and is not an official Apple website.
 
-## 👩‍💻 Author
 
-**Walaa Hisham Fathy Mahmoud**
 
 ---
 
 <div align="center">
 
-Made with ❤️ as a front-end graduation/course project.
+Made with ❤️ as a front-end  project.
 
 </div>
