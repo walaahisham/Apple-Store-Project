@@ -1,14 +1,23 @@
-window.addEventListener("load", () => {
-  // Get the page loader element
+
+// Hide the page loader when the DOM is ready.
+function hidePageLoader() {
   const loader = document.getElementById("pageLoader");
 
-  if (loader) {
-    // Hide the loader
-    loader.classList.add("hidden");
+  if (!loader) return;
 
-    // Remove the loader from the DOM after the transition
-    setTimeout(() => {
-      loader.remove();
-    }, 500);
-  }
-});
+  loader.classList.add("hidden");
+
+  setTimeout(() => {
+    loader.remove();
+  }, 500);
+}
+
+// Handle pages that are still loading or already ready.
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", hidePageLoader);
+} else {
+  hidePageLoader();
+}
+
+// Fallback: prevent the loader from staying visible too long.
+setTimeout(hidePageLoader, 5000);
