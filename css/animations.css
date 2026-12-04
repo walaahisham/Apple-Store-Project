@@ -1,0 +1,185 @@
+
+/* =====================================================
+   APPLE STORE — ANIMATIONS
+   Motion and interactive visual effects
+===================================================== */
+
+/* ================= GENERAL ANIMATIONS ================= */
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* ================= PRODUCT DETAIL PAINT EFFECT ================= */
+
+.detail-gallery {
+  position: relative;
+  overflow: hidden;
+}
+
+.paint-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+
+  pointer-events: none;
+
+  background: radial-gradient(
+    circle at 50% 50%,
+    var(--paint-color, #0071e3) 0%,
+    transparent 75%
+  );
+
+  opacity: 0;
+  clip-path: circle(0% at 50% 50%);
+}
+
+.paint-overlay.is-painting {
+  animation: paintBrushSweep
+    .75s cubic-bezier(.22, 1, .36, 1) forwards;
+}
+
+@keyframes paintBrushSweep {
+  0% {
+    opacity: .85;
+    clip-path: circle(0% at 15% 85%);
+  }
+
+  45% {
+    opacity: .75;
+    clip-path: circle(130% at 50% 50%);
+  }
+
+  100% {
+    opacity: 0;
+    clip-path: circle(150% at 85% 15%);
+  }
+}
+
+/* ================= PRODUCT IMAGE REVEAL ================= */
+
+@keyframes detailReveal {
+  0% {
+    opacity: .2;
+    transform: scale(.94);
+    filter: blur(4px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: scale(1);
+    filter: blur(0);
+  }
+}
+
+.detail-img-painted {
+  animation: detailReveal
+    .65s cubic-bezier(.22, 1, .36, 1);
+}
+
+/* ================= FLOATING HERO IMAGE ================= */
+
+.floating-hero-img {
+  animation: floatSlow 5s ease-in-out infinite;
+  transition: transform .4s ease;
+}
+
+.floating-hero-img:hover {
+  transform: scale(1.04);
+}
+
+/* ================= PRODUCT CARD ANIMATION ================= */
+
+.product-card {
+  animation: fadeSlideUp .45s ease backwards;
+
+  transition:
+    transform .4s cubic-bezier(.22, 1, .36, 1),
+    box-shadow .4s cubic-bezier(.22, 1, .36, 1),
+    border-color .3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+}
+
+/* ================= BUTTON INTERACTIONS ================= */
+
+.btn-primary:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 113, 227, .35);
+}
+
+.btn-primary:active:not(:disabled) {
+  transform: scale(.97);
+}
+
+/* ================= INFO CARD INTERACTIONS ================= */
+
+.info-card {
+  transition:
+    transform .25s ease,
+    border-color .25s ease,
+    box-shadow .25s ease;
+}
+
+.info-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--accent-blue);
+}
+
+/* ================= PRODUCT COLOR SWATCHES ================= */
+
+.swatch-dot {
+  width: 18px;
+  height: 18px;
+
+  border: 2px solid var(--bg-surface);
+  border-radius: 50%;
+
+  box-shadow: 0 0 0 1px rgba(128, 128, 128, .45);
+
+  cursor: pointer;
+
+  transition:
+    transform .25s ease,
+    box-shadow .25s ease;
+}
+
+.swatch-dot:hover,
+.swatch-dot.active {
+  transform: scale(1.28);
+  box-shadow: 0 0 0 2px var(--accent-blue);
+}
+
+/* ================= REDUCED MOTION ================= */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}

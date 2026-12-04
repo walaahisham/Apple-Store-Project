@@ -1,0 +1,199 @@
+
+/* =====================================================
+   APPLE STORE — RESPONSIVE DESIGN
+===================================================== */
+
+/* ================= TABLET & SMALL LAPTOP ================= */
+
+@media (max-width: 960px) {
+
+  /* Hero Section */
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-visual img {
+    max-height: 260px;
+  }
+
+  /* Product Details */
+
+  .product-detail-layout {
+    grid-template-columns: 1fr;
+  }
+
+  /* Cart Layout */
+
+  .cart-layout {
+    grid-template-columns: 1fr;
+  }
+
+  /* Related Products */
+
+  .related-products-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+/* ================= TABLET ================= */
+
+@media (max-width: 768px) {
+
+  /* Stats */
+
+  .stats-banner {
+    grid-template-columns: 1fr;
+  }
+
+  /* Product Details */
+
+  .product-detail-layout {
+    padding: 20px;
+  }
+
+  /* Main Sections */
+
+  .main-section {
+    padding-block: 40px 60px;
+  }
+
+  /* Reviews */
+
+  .reviews-heading {
+    gap: 18px;
+  }
+
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 560px) {
+
+  /* Container */
+
+  .container {
+    width: min(100% - 28px, 1320px);
+  }
+
+  /* Hero */
+
+  .hero-grid {
+    gap: 25px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(28px, 8vw, 38px);
+  }
+
+  .hero-content p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .hero-visual img {
+    max-height: 220px;
+  }
+
+  /* Products */
+
+  .products-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .related-products-grid {
+    grid-template-columns: 1fr;
+    max-width: 340px;
+    margin-inline: auto;
+  }
+
+  /* Product Details */
+
+  .product-detail-layout {
+    padding: 16px;
+    gap: 20px;
+  }
+
+  .detail-gallery {
+    min-height: 250px;
+  }
+
+  /* Cart */
+
+  .cart-item-row {
+    gap: 12px;
+  }
+
+  .cart-item-row img {
+    max-width: 85px;
+  }
+
+  /* Buttons */
+
+  .btn-primary,
+  .btn-glass,
+  .btn-outline {
+    max-width: 100%;
+  }
+
+  /* Search */
+
+  .search-box {
+    width: 100%;
+  }
+
+  /* Category Tabs */
+
+  .category-tabs {
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    scrollbar-width: none;
+  }
+
+  .category-tabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  .cat-tab {
+    flex-shrink: 0;
+  }
+
+  /* Footer */
+
+  .site-footer {
+    text-align: center;
+  }
+
+}
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 380px) {
+
+  .container {
+    width: min(100% - 20px, 1320px);
+  }
+
+  .hero-content h1 {
+    font-size: 26px;
+  }
+
+  .hero-banner {
+    padding-inline: 14px;
+  }
+
+  .product-detail-layout {
+    padding: 12px;
+  }
+
+  .loader-content h2 {
+    font-size: 21px;
+  }
+
+  .related-product-info {
+    padding: 16px;
+  }
+
+}
