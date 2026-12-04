@@ -45,8 +45,8 @@
           localStorage.getItem("appleStoreTheme") || "dark";
 
         const savedLang =
-          localStorage.getItem("appleStoreLang") || "ar";
-
+           var lang = localStorage.getItem("appleStoreLang") || "en";
+        
         root.setAttribute("data-theme", savedTheme);
         root.lang = savedLang;
         root.dir = savedLang === "ar" ? "rtl" : "ltr";
