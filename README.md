@@ -1,7 +1,4 @@
 
-
-readme = """<div align="center">
-
 # 🍎 Apple Store
 
 ### A Modern Apple-Inspired E-Commerce Website
