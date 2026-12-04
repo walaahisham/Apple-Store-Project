@@ -36,27 +36,27 @@
   <link rel="stylesheet" href="css/features.css">
 
   <!-- Apply saved theme and language before page rendering -->
-  <script>
-    (function () {
-      try {
-        const root = document.documentElement;
+<script>
+  (function () {
+    try {
+      const root = document.documentElement;
 
-        const savedTheme =
-          localStorage.getItem("appleStoreTheme") || "dark";
+      const savedTheme =
+        localStorage.getItem("appleStoreTheme") || "dark";
 
-        const savedLang =
-var lang = localStorage.getItem("appleStoreLang") || "en";
-        
-        root.setAttribute("data-theme", savedTheme);
-        root.lang = savedLang;
-        root.dir = savedLang === "ar" ? "rtl" : "ltr";
+      const savedLang =
+        localStorage.getItem("appleStoreLang") || "en";
 
-      } catch (error) {
-        document.documentElement.lang = "ar";
-        document.documentElement.dir = "rtl";
-      }
-    })();
-  </script>
+      root.setAttribute("data-theme", savedTheme);
+      root.lang = savedLang;
+      root.dir = savedLang === "ar" ? "rtl" : "ltr";
+
+    } catch (error) {
+      document.documentElement.lang = "en";
+      document.documentElement.dir = "ltr";
+    }
+  })();
+</script>
 </head>
 
 <body>
